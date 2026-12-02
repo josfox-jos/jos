@@ -224,6 +224,7 @@ Measured on the published packages, 2026-11-05. Honest by design: the specificat
 | [dotjos](https://pypi.org/project/dotjos/) · [josctl](https://pypi.org/project/josctl/) · [foxtana](https://pypi.org/project/foxtana/) | In-memory Python SDK (`jos-py` + optional `libjos` C99 FFI), desired-state controller and `FOXTANA` coordinator on PyPI. 0.1.0 | `pip install dotjos josctl foxtana` |
 | [josfox.cloud/jos](https://pkg.go.dev/josfox.cloud/jos) · [/foxtana](https://pkg.go.dev/josfox.cloud/foxtana) · [/krmen](https://pkg.go.dev/josfox.cloud/krmen) · [/alaia](https://pkg.go.dev/josfox.cloud/alaia) | Zero-dependency Go modules: RFC 8785 JCS + `art_<sha256>` sealing (`2.50 µs`), `KRMEN`, `ALAIA` and `FOXTANA`. 0.1.2 / 0.1.0 | `go get josfox.cloud/jos@v0.1.2` |
 | [libjos](https://github.com/josfox-jos/libjos) (`CLibJos` · `JosSwift`) | Portable C99 reference library + CMake + Swift Package Manager (`macOS`, `iOS`, `visionOS`, `Linux`, `Windows`), `1.15 µs` zero-heap stack-buffer sealing. 0.1.0 | `https://github.com/josfox-jos/libjos` |
+| [jos-rs](https://github.com/josfox-jos/jos-rs) (`jos-core` · `jos` · `athena-jos` · `foxtana` · `alaia` · `krmen` · `josfox`) | Zero-dependency Rust workspace (`edition = "2021"`), C-ABI FFI (`cdylib`/`staticlib`), and native ATHENA L2 Judge Engine (`E0`, `ATH-008`, `ATH-007`). 0.1.0 | `cargo add --git https://github.com/josfox-jos/jos-rs jos` |
 | [Standalone binaries (`v2.5.0`)](https://github.com/josfox-jos/jos/releases/tag/v2.5.0) | Static zero-dependency `jos` and `foxtana` binaries for macOS (`arm64`/`amd64`), Linux (`amd64`/`arm64`) and Windows (`amd64`), with `SHA256SUMS.txt`. 2.5.0 | [GitHub Releases](https://github.com/josfox-jos/jos/releases/tag/v2.5.0) |
 | [VS Code extension](https://marketplace.visualstudio.com/items?itemName=JOSFOX.josfox-jos) | `.jos` for VS Code, Cursor, Windsurf and Antigravity: schema validation and the jos console. 2.1.0 | Visual Studio Marketplace |
 
@@ -270,6 +271,7 @@ Jos
 - [A2A.jos: Agent2Agent protocol fork for carrying `.jos` contracts](https://github.com/josfox-ai/A2A.jos) — where `.jos` meets agent-to-agent transport.
 - [.jos-a2a-js: A2A JavaScript SDK fork for `.jos` interoperability](https://github.com/josfox-ai/.jos-a2a-js) — the JavaScript side of that work.
 - [libjos: portable C99 reference library, CMake and SwiftPM (`CLibJos` / `JosSwift`)](https://github.com/josfox-jos/libjos) — native sub-2 µs RFC 8785 JCS + `art_<sha256>` sealing for C, C++, Swift, Python FFI and embedded runtimes.
+- [jos-rs: official zero-dependency Rust workspace & native ATHENA Judge Engine](https://github.com/josfox-jos/jos-rs) — 7 crates (`jos-core`, `jos`, `athena-jos`, `foxtana`, `alaia`, `krmen`, `josfox`) with C-ABI FFI and 6/6 conformance vectors.
 - [jos-go](https://github.com/josfox-jos/jos-go) · [foxtana-go](https://github.com/josfox-jos/foxtana-go) · [krmen-go](https://github.com/josfox-jos/krmen-go) · [alaia-go](https://github.com/josfox-jos/alaia-go) — zero-dependency Go modules indexed at [`pkg.go.dev/josfox.cloud/...`](https://pkg.go.dev/josfox.cloud/jos).
 
 **Built by JOSFOX**
